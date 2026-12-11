@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Виртуальные окружения
+venv/
+.venv/
+env/
+
+# Секреты
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Данные и модели
+data/
+models/
+*.pkl
+*.pt
+*.pth
+*.h5
+*.onnx
+*.joblib
+
+# Эксперименты
+mlruns/
+wandb/
+
+# IDE и система
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
