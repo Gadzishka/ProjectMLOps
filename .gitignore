@@ -16,8 +16,8 @@ env/
 .ipynb_checkpoints/
 
 # Данные и модели
-data/
 models/
+features/
 *.pkl
 *.pt
 *.pth
@@ -26,6 +26,8 @@ models/
 *.joblib
 
 # Эксперименты
+mlartifacts/
+mlflow.db
 mlruns/
 wandb/
 
@@ -34,3 +36,4 @@ wandb/
 .idea/
 .DS_Store
 Thumbs.db
+/data
